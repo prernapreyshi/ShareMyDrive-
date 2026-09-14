@@ -150,7 +150,6 @@ export default function AvailableRideRequests() {
             )}
           </VStack>
         </TabPanel>
-
         <TabPanel>
           <VStack align="stretch">
             {history.length ? (
